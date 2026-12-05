@@ -1,127 +1,158 @@
 <div align="center">
 
-# <code>umar@github:~$ whoami</code>
+<img src="./assets/banner.png" alt="Umar Qureshi Banner" width="100%" />
 
-**Umar Qureshi** · Full Stack Developer · Web Applications · APIs · Automation
+# Hi, I'm Umar Qureshi 👋
 
-<img src="./assets/terminal.svg" alt="ASCII-art portrait of Umar Qureshi and full-stack developer terminal profile" width="100%" />
+### Full Stack Developer  
+### Building web apps, APIs & modern digital experiences
 
-[![Email](https://img.shields.io/badge/Email-Contact_Me-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:uqureshi461@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/umarqureshi07/)
-[![GitHub](https://img.shields.io/badge/GitHub-u--qureshi-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/u-qureshi)
-
-</div>
-
-## `> about_me`
-
-```yaml
-name: Umar Qureshi
-role: Full Stack Developer
-core_languages: [JavaScript, TypeScript, Python]
-frontend: [React, Next.js]
-backend: [Node.js]
-tooling: [VS Code, Git, GitHub, Supabase]
-interests: [Web Applications, APIs, Automation]
-status: Building, learning, and improving
-```
-
-## `> core_stack`
-
-<div align="center">
-
-**Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
-
-**Frameworks & runtime**
-
-![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
-
-**Developer tools & backend platform**
-
-![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-0D1117?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
+<p align="center">
+  <a href="mailto:uqureshi461@gmail.com">
+    <img src="https://img.shields.io/badge/Email-uqureshi461%40gmail.com-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/umarqureshi07/">
+    <img src="https://img.shields.io/badge/LinkedIn-Umar%20Qureshi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/u-qureshi">
+    <img src="https://img.shields.io/badge/GitHub-u--qureshi-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 </div>
 
-## `> technologies_on_my_radar`
+---
 
-> Advanced technologies I am interested in exploring or working more with. **This list is not a claim of professional proficiency.** Remove anything that is not relevant to your goals.
+## 🧑‍💻 About Me
+
+I'm a passionate **Full Stack Developer** who enjoys building scalable, modern, and user-focused applications.  
+I work across the frontend and backend to create clean digital experiences, powerful APIs, and production-ready systems.
+
+- 💻 Full Stack Web Development
+- ⚛️ Building modern apps with **React / Next.js**
+- 🟢 Backend development with **Node.js**
+- 🐍 Problem solving and automation with **Python**
+- 🛠️ Clean UI, structured code, and practical solutions
+- 🚀 Always learning, building, and improving
+
+---
+
+## 🚀 Core Tech Stack
+
+### Languages
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=fff" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=fff" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=fff" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=fff" />
+</p>
+
+### Frontend
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwind-css&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Responsive_Design-111827?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</p>
+
+### Backend
+<p>
+  <img src="https://img.shields.io/badge/Node.js-20232A?style=for-the-badge&logo=node.js&logoColor=5FA04E" />
+  <img src="https://img.shields.io/badge/REST_API-0F172A?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Authentication-1F2937?style=for-the-badge&logo=auth0&logoColor=white" />
+  <img src="https://img.shields.io/badge/API_Integration-111827?style=for-the-badge&logo=postman&logoColor=FF6C37" />
+</p>
+
+### Database & Backend Services
+<p>
+  <img src="https://img.shields.io/badge/Supabase-0F172A?style=for-the-badge&logo=supabase&logoColor=3ECF8E" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=336791" />
+  <img src="https://img.shields.io/badge/Firebase-0F172A?style=for-the-badge&logo=firebase&logoColor=FFCA28" />
+</p>
+
+---
+
+## 🛠 Tools I Use
+
+<p>
+  <img src="https://img.shields.io/badge/VS_Code-0F172A?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" />
+  <img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032" />
+  <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-0F172A?style=for-the-badge&logo=postman&logoColor=FF6C37" />
+  <img src="https://img.shields.io/badge/Vercel-0F172A?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Netlify-0F172A?style=for-the-badge&logo=netlify&logoColor=00C7B7" />
+  <img src="https://img.shields.io/badge/npm-0F172A?style=for-the-badge&logo=npm&logoColor=CB3837" />
+  <img src="https://img.shields.io/badge/Yarn-0F172A?style=for-the-badge&logo=yarn&logoColor=2C8EBB" />
+  <img src="https://img.shields.io/badge/Linux-0F172A?style=for-the-badge&logo=linux&logoColor=FCC624" />
+  <img src="https://img.shields.io/badge/Chrome_DevTools-0F172A?style=for-the-badge&logo=googlechrome&logoColor=4285F4" />
+</p>
+
+---
+
+## 🌱 Also Familiar / Exploring
+
+<p>
+  <img src="https://img.shields.io/badge/Express.js-0F172A?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-0F172A?style=for-the-badge&logo=prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2496ED" />
+  <img src="https://img.shields.io/badge/Redis-0F172A?style=for-the-badge&logo=redis&logoColor=DC382D" />
+  <img src="https://img.shields.io/badge/JWT-0F172A?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+  <img src="https://img.shields.io/badge/Socket.io-0F172A?style=for-the-badge&logo=socketdotio&logoColor=white" />
+</p>
+
+---
+
+## 📌 What I Focus On
+
+- Building clean and responsive web interfaces
+- Developing backend APIs and business logic
+- Connecting apps with databases and external services
+- Creating scalable full stack applications
+- Writing maintainable and production-friendly code
+
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-**Frontend architecture & UI**
-
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18202F?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-18202F?style=flat-square&logo=redux&logoColor=764ABC)
-![Zustand](https://img.shields.io/badge/Zustand-18202F?style=flat-square)
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-18202F?style=flat-square&logo=reactquery&logoColor=FF4154)
-![Framer Motion](https://img.shields.io/badge/Motion-18202F?style=flat-square&logo=framer&logoColor=0055FF)
-![Storybook](https://img.shields.io/badge/Storybook-18202F?style=flat-square&logo=storybook&logoColor=FF4785)
-
-**Backend, APIs & data**
-
-![Express](https://img.shields.io/badge/Express-18202F?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-18202F?style=flat-square&logo=fastapi&logoColor=009688)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18202F?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Prisma](https://img.shields.io/badge/Prisma-18202F?style=flat-square&logo=prisma&logoColor=2D3748)
-![Redis](https://img.shields.io/badge/Redis-18202F?style=flat-square&logo=redis&logoColor=FF4438)
-![GraphQL](https://img.shields.io/badge/GraphQL-18202F?style=flat-square&logo=graphql&logoColor=E10098)
-
-**Cloud, DevOps & delivery**
-
-![Docker](https://img.shields.io/badge/Docker-18202F?style=flat-square&logo=docker&logoColor=2496ED)
-![AWS](https://img.shields.io/badge/AWS-18202F?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
-![Vercel](https://img.shields.io/badge/Vercel-18202F?style=flat-square&logo=vercel&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-18202F?style=flat-square&logo=cloudflare&logoColor=F38020)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-18202F?style=flat-square&logo=githubactions&logoColor=2088FF)
-![Nginx](https://img.shields.io/badge/Nginx-18202F?style=flat-square&logo=nginx&logoColor=009639)
-
-**Quality, productivity & collaboration**
-
-![Playwright](https://img.shields.io/badge/Playwright-18202F?style=flat-square&logo=playwright&logoColor=2EAD33)
-![Vitest](https://img.shields.io/badge/Vitest-18202F?style=flat-square&logo=vitest&logoColor=6E9F18)
-![Jest](https://img.shields.io/badge/Jest-18202F?style=flat-square&logo=jest&logoColor=C21325)
-![Postman](https://img.shields.io/badge/Postman-18202F?style=flat-square&logo=postman&logoColor=FF6C37)
-![Figma](https://img.shields.io/badge/Figma-18202F?style=flat-square&logo=figma&logoColor=F24E1E)
-![Linux](https://img.shields.io/badge/Linux-18202F?style=flat-square&logo=linux&logoColor=FCC624)
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=u-qureshi&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=u-qureshi&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
-## `> github_activity`
+---
+
+## 🔥 GitHub Streak
 
 <div align="center">
 
-<!-- Third-party GitHub Stats images may be rate-limited or unavailable. -->
-<img src="https://github-readme-stats.vercel.app/api?username=u-qureshi&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark&amp;rank_icon=github" alt="GitHub overview stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=u-qureshi&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark" alt="Most used public repository languages" height="165" />
+<img src="https://streak-stats.demolab.com?user=u-qureshi&theme=tokyonight&hide_border=true" />
 
 </div>
 
-## `> selected_work`
+---
 
-<!-- Replace the links below with your best projects, if these repositories are still available and you wish to feature them. -->
+## 🤝 Connect With Me
 
-- [Portfolio](https://github.com/u-qureshi/portfolio) — Personal developer portfolio
-- [AI Schedule University](https://github.com/u-qureshi/ai-schedule-university) — Scheduling project
-- [Cinema Management System](https://github.com/u-qureshi/CinemaManagmentSystem) — Java application
+<p align="center">
+  <a href="mailto:uqureshi461@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/umarqureshi07/">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/u-qureshi">
+    <img src="https://img.shields.io/badge/GitHub-Visit_Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-## `> connect`
-
-```bash
-$ echo "Have a project in mind? Let's connect."
-$ mailto uqureshi461@gmail.com
-$ open https://www.linkedin.com/in/umarqureshi07/
-```
+---
 
 <div align="center">
 
-*Build thoughtfully. Ship confidently. Keep learning.*
+### ⚡ “Code. Build. Improve. Repeat.”
 
 </div>
