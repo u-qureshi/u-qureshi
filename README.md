@@ -1,158 +1,198 @@
 <div align="center">
 
-<img src="./assets/banner.png" alt="Umar Qureshi Banner" width="100%" />
+<img src="./assets/banner.png" alt="Umar Qureshi — Full Stack Developer" width="100%" />
 
-# Hi, I'm Umar Qureshi 👋
+<br/>
 
-### Full Stack Developer  
-### Building web apps, APIs & modern digital experiences
+<a href="https://github.com/u-qureshi"><img src="https://img.shields.io/badge/GitHub-u--qureshi-0B1220?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/umarqureshi07/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1220?style=for-the-badge&logo=linkedin&logoColor=E7BE79" alt="LinkedIn" /></a>
+<a href="mailto:uqureshi461@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-0B1220?style=for-the-badge&logo=gmail&logoColor=E7BE79" alt="Email" /></a>
 
-<p align="center">
-  <a href="mailto:uqureshi461@gmail.com">
-    <img src="https://img.shields.io/badge/Email-uqureshi461%40gmail.com-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/umarqureshi07/">
-    <img src="https://img.shields.io/badge/LinkedIn-Umar%20Qureshi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/u-qureshi">
-    <img src="https://img.shields.io/badge/GitHub-u--qureshi-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<br/><br/>
+
+**FULL STACK DEVELOPER** &nbsp;·&nbsp; **WEB APPLICATIONS** &nbsp;·&nbsp; **API DEVELOPMENT** &nbsp;·&nbsp; **AUTOMATION**
+
+*Designing thoughtful interfaces. Engineering reliable backends. Building products that solve real problems.*
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## 01 / About me
 
-I'm a passionate **Full Stack Developer** who enjoys building scalable, modern, and user-focused applications.  
-I work across the frontend and backend to create clean digital experiences, powerful APIs, and production-ready systems.
+```typescript
+const umar = {
+  name: 'Umar Qureshi',
+  role: 'Full Stack Developer',
+  focus: ['Web Applications', 'API Development', 'Automation'],
+  languages: ['JavaScript', 'TypeScript', 'Python'],
+  frameworkStack: ['React', 'Next.js', 'Node.js'],
+  tools: ['VS Code', 'Git', 'GitHub', 'Supabase'],
+  principle: 'Build with purpose. Ship with quality.',
+};
+```
 
-- 💻 Full Stack Web Development
-- ⚛️ Building modern apps with **React / Next.js**
-- 🟢 Backend development with **Node.js**
-- 🐍 Problem solving and automation with **Python**
-- 🛠️ Clean UI, structured code, and practical solutions
-- 🚀 Always learning, building, and improving
+I develop end-to-end web experiences, from accessible interfaces and application logic to databases, integrations, and deployment workflows. I value readable code, practical architecture, thoughtful user experience, and continuous improvement.
+
+- **Frontend:** responsive interfaces, component-driven development, and modern web applications.
+- **Backend:** application logic, APIs, data modeling, and third-party integrations.
+- **Engineering mindset:** performance, maintainability, security awareness, and automation.
 
 ---
 
-## 🚀 Core Tech Stack
+## 02 / Core technology stack
 
-### Languages
+> Technologies you've identified as your primary stack.
+
+### Programming languages
+
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=fff" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=fff" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=fff" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=fff" />
+<img src="https://skillicons.dev/icons?i=js,ts,py&theme=dark" alt="JavaScript, TypeScript, Python" />
 </p>
 
-### Frontend
+### Frameworks and runtime
+
 <p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwind-css&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/Responsive_Design-111827?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs&theme=dark" alt="React, Next.js, Node.js" />
 </p>
 
-### Backend
-<p>
-  <img src="https://img.shields.io/badge/Node.js-20232A?style=for-the-badge&logo=node.js&logoColor=5FA04E" />
-  <img src="https://img.shields.io/badge/REST_API-0F172A?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Authentication-1F2937?style=for-the-badge&logo=auth0&logoColor=white" />
-  <img src="https://img.shields.io/badge/API_Integration-111827?style=for-the-badge&logo=postman&logoColor=FF6C37" />
-</p>
+### Development workspace and backend platform
 
-### Database & Backend Services
 <p>
-  <img src="https://img.shields.io/badge/Supabase-0F172A?style=for-the-badge&logo=supabase&logoColor=3ECF8E" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=336791" />
-  <img src="https://img.shields.io/badge/Firebase-0F172A?style=for-the-badge&logo=firebase&logoColor=FFCA28" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github,supabase&theme=dark" alt="VS Code, Git, GitHub, Supabase" />
 </p>
 
 ---
 
-## 🛠 Tools I Use
+## 03 / Engineering disciplines
 
-<p>
-  <img src="https://img.shields.io/badge/VS_Code-0F172A?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" />
-  <img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032" />
-  <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-0F172A?style=for-the-badge&logo=postman&logoColor=FF6C37" />
-  <img src="https://img.shields.io/badge/Vercel-0F172A?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Netlify-0F172A?style=for-the-badge&logo=netlify&logoColor=00C7B7" />
-  <img src="https://img.shields.io/badge/npm-0F172A?style=for-the-badge&logo=npm&logoColor=CB3837" />
-  <img src="https://img.shields.io/badge/Yarn-0F172A?style=for-the-badge&logo=yarn&logoColor=2C8EBB" />
-  <img src="https://img.shields.io/badge/Linux-0F172A?style=for-the-badge&logo=linux&logoColor=FCC624" />
-  <img src="https://img.shields.io/badge/Chrome_DevTools-0F172A?style=for-the-badge&logo=googlechrome&logoColor=4285F4" />
-</p>
+| Area | What I focus on |
+|:---|:---|
+| **Frontend engineering** | Component architecture, responsive layouts, reusable UI, and accessibility |
+| **Backend engineering** | API design, server-side logic, authentication flows, and integrations |
+| **Data & persistence** | Relational-data fundamentals, queries, and application data flows |
+| **Application delivery** | Source control, debugging, environment configuration, and deployment readiness |
+| **Software quality** | Readability, validation, error handling, testability, and performance |
+| **Automation** | Streamlining repetitive workflows and connecting systems through APIs |
 
 ---
 
-## 🌱 Also Familiar / Exploring
+## 04 / Wider engineering ecosystem
 
-<p>
-  <img src="https://img.shields.io/badge/Express.js-0F172A?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prisma-0F172A?style=for-the-badge&logo=prisma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2496ED" />
-  <img src="https://img.shields.io/badge/Redis-0F172A?style=for-the-badge&logo=redis&logoColor=DC382D" />
-  <img src="https://img.shields.io/badge/JWT-0F172A?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
-  <img src="https://img.shields.io/badge/Socket.io-0F172A?style=for-the-badge&logo=socketdotio&logoColor=white" />
-</p>
+> **Exploring / interested in:** This section is a technology map, **not a claim of professional experience with every tool**. Keep the tools you actually use and remove others whenever you want.
+
+<details>
+<summary><b>Frontend & interface engineering</b> — expand</summary>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,sass,bootstrap,redux,vite,webpack,materialui,figma&theme=dark" alt="HTML, CSS, Tailwind CSS, Sass, Bootstrap, Redux, Vite, Webpack, Material UI, Figma" />
+
+`Semantic HTML` · `Responsive design` · `Component systems` · `Accessibility` · `Design systems` · `State management` · `Performance`
+
+</details>
+
+<details>
+<summary><b>Backend, APIs & data</b> — expand</summary>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=express,nestjs,fastapi,django,prisma,postgres,mysql,mongodb,redis,firebase&theme=dark" alt="Express, NestJS, FastAPI, Django, Prisma, PostgreSQL, MySQL, MongoDB, Redis, Firebase" />
+
+`REST APIs` · `Webhooks` · `OAuth 2.0` · `JWT` · `Background jobs` · `Caching` · `Database migrations` · `API documentation`
+
+</details>
+
+<details>
+<summary><b>Cloud, DevOps & infrastructure</b> — expand</summary>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,vercel,netlify,linux,nginx,githubactions,bash&theme=dark" alt="Docker, Kubernetes, AWS, Google Cloud, Vercel, Netlify, Linux, Nginx, GitHub Actions, Bash" />
+
+`CI/CD` · `Deployment` · `Containers` · `Observability` · `Environment management` · `Infrastructure fundamentals`
+
+</details>
+
+<details>
+<summary><b>Testing, collaboration & productivity</b> — expand</summary>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=jest,vitest,playwright,postman,github,gitlab,notion,discord&theme=dark" alt="Jest, Vitest, Playwright, Postman, GitHub, GitLab, Notion, Discord" />
+
+`Unit testing` · `Integration testing` · `End-to-end testing` · `Code review` · `Documentation` · `Agile workflows`
+
+</details>
+
+<details>
+<summary><b>AI, intelligent products & automation</b> — expand</summary>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv&theme=dark" alt="Python, PyTorch, TensorFlow, OpenCV" />
+
+`LLM integrations` · `AI-assisted workflows` · `Prompt design` · `Data processing` · `Workflow orchestration` · `Responsible automation`
+
+</details>
 
 ---
 
-## 📌 What I Focus On
+## 05 / How I approach building software
 
-- Building clean and responsive web interfaces
-- Developing backend APIs and business logic
-- Connecting apps with databases and external services
-- Creating scalable full stack applications
-- Writing maintainable and production-friendly code
+```text
+ DISCOVER     → Understand the problem and define the requirements
+ DESIGN       → Plan the experience, data flow, and architecture
+ BUILD        → Implement accessible UI and dependable services
+ VERIFY       → Test features, edge cases, and integrations
+ DELIVER      → Review, document, and release with confidence
+ IMPROVE      → Monitor feedback and refine the product
+```
+
+**The details matter:** clear interfaces, predictable APIs, resilient error states, meaningful validation, sensible security defaults, and documentation others can use.
 
 ---
 
-## 📊 GitHub Stats
+## 06 / Featured repositories
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=u-qureshi&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=u-qureshi&layout=compact&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/u-qureshi/CinemaManagmentSystem"><img src="https://github-readme-stats.vercel.app/api/pin/?username=u-qureshi&repo=CinemaManagmentSystem&theme=github_dark&hide_border=true" alt="Cinema Management System repository" /></a>
+<a href="https://github.com/u-qureshi/ai-schedule-university"><img src="https://github-readme-stats.vercel.app/api/pin/?username=u-qureshi&repo=ai-schedule-university&theme=github_dark&hide_border=true" alt="AI Schedule University repository" /></a>
+
+<a href="https://github.com/u-qureshi/newsletter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=u-qureshi&repo=newsletter&theme=github_dark&hide_border=true" alt="Newsletter repository" /></a>
+<a href="https://github.com/u-qureshi/portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=u-qureshi&repo=portfolio&theme=github_dark&hide_border=true" alt="Portfolio repository" /></a>
 
 </div>
 
+<p align="center"><a href="https://github.com/u-qureshi?tab=repositories"><b>Explore all repositories →</b></a></p>
+
 ---
 
-## 🔥 GitHub Streak
+## 07 / GitHub insights
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=u-qureshi&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=u-qureshi&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Umar's GitHub statistics" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=u-qureshi&layout=compact&theme=github_dark&hide_border=true" alt="Most-used languages across public repositories" height="165" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=u-qureshi&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
----
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="mailto:uqureshi461@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/umarqureshi07/">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/u-qureshi">
-    <img src="https://img.shields.io/badge/GitHub-Visit_Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<sub>Stats are provided by independent services and may occasionally be unavailable. Language cards represent repository data, not a complete skills assessment.</sub>
 
 ---
+
+## 08 / Let's connect
 
 <div align="center">
 
-### ⚡ “Code. Build. Improve. Repeat.”
+**Have a web application, API integration, or software idea in mind?**
+
+<a href="mailto:uqureshi461@gmail.com"><img src="https://img.shields.io/badge/Email-uqureshi461%40gmail.com-0B1220?style=for-the-badge&logo=gmail&logoColor=E7BE79" alt="Email Umar" /></a>
+<a href="https://www.linkedin.com/in/umarqureshi07/"><img src="https://img.shields.io/badge/LinkedIn-Umar_Qureshi-0B1220?style=for-the-badge&logo=linkedin&logoColor=E7BE79" alt="LinkedIn profile" /></a>
+<a href="https://github.com/u-qureshi"><img src="https://img.shields.io/badge/GitHub-u--qureshi-0B1220?style=for-the-badge&logo=github&logoColor=E7BE79" alt="GitHub profile" /></a>
+
+<br/><br/>
+
+<sub>ENGINEER WITH PURPOSE &nbsp;•&nbsp; BUILD WITH CARE &nbsp;•&nbsp; KEEP IMPROVING</sub>
 
 </div>
