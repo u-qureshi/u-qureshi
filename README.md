@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./assets/banner.png" alt="Umar Qureshi — Full Stack Developer" width="100%" />
+<img src="./assets/banner.svg" alt="Umar Qureshi, Full Stack Developer. One cinema seat is booked and travels through the interface, the API and the database." width="100%" />
 
-<br/>
+<br/><br/>
 
-<a href="https://github.com/u-qureshi"><img src="https://img.shields.io/badge/GitHub-u--qureshi-0B1220?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/umarqureshi07/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1220?style=for-the-badge&logo=linkedin&logoColor=E7BE79" alt="LinkedIn" /></a>
-<a href="mailto:uqureshi461@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-0B1220?style=for-the-badge&logo=gmail&logoColor=E7BE79" alt="Email" /></a>
+<a href="mailto:uqureshi461@gmail.com"><img src="./assets/link-email.svg" alt="Email" height="55" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/umarqureshi07/"><img src="./assets/link-linkedin.svg" alt="LinkedIn" height="55" /></a>&nbsp;
+<a href="https://github.com/u-qureshi"><img src="./assets/link-github.svg" alt="GitHub" height="55" /></a>
 
 <br/><br/>
 
@@ -187,9 +187,9 @@ I develop end-to-end web experiences, from accessible interfaces and application
 
 **Have a web application, API integration, or software idea in mind?**
 
-<a href="mailto:uqureshi461@gmail.com"><img src="https://img.shields.io/badge/Email-uqureshi461%40gmail.com-0B1220?style=for-the-badge&logo=gmail&logoColor=E7BE79" alt="Email Umar" /></a>
-<a href="https://www.linkedin.com/in/umarqureshi07/"><img src="https://img.shields.io/badge/LinkedIn-Umar_Qureshi-0B1220?style=for-the-badge&logo=linkedin&logoColor=E7BE79" alt="LinkedIn profile" /></a>
-<a href="https://github.com/u-qureshi"><img src="https://img.shields.io/badge/GitHub-u--qureshi-0B1220?style=for-the-badge&logo=github&logoColor=E7BE79" alt="GitHub profile" /></a>
+<a href="mailto:uqureshi461@gmail.com"><img src="https://img.shields.io/badge/Email-uqureshi461%40gmail.com-2D36F0?style=for-the-badge&labelColor=14168F&logo=gmail&logoColor=white" alt="Email Umar" /></a>
+<a href="https://www.linkedin.com/in/umarqureshi07/"><img src="https://img.shields.io/badge/LinkedIn-Umar_Qureshi-2D36F0?style=for-the-badge&labelColor=14168F&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
+<a href="https://github.com/u-qureshi"><img src="https://img.shields.io/badge/GitHub-u--qureshi-2D36F0?style=for-the-badge&labelColor=14168F&logo=github&logoColor=white" alt="GitHub profile" /></a>
 
 <br/><br/>
 
