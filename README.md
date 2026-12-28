@@ -1,6 +1,6 @@
 <div align="center">
 
-<p><img src="./assets/banner.svg" alt="Umar Qureshi, Full Stack Developer. One cinema seat is booked and travels through the interface, the API and the database." width="100%" /></p>
+<p><img src="./assets/banner.svg" alt="Umar Qureshi, Full Stack Developer. A commit is pushed, passes lint, test and build, merges into main and deploys through the data, API and interface layers. A visitor then books a cinema seat and gets a ticket." width="100%" /></p>
 
 <a href="mailto:uqureshi461@gmail.com"><img src="./assets/link-email.svg" alt="Email" height="55" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/umarqureshi07/"><img src="./assets/link-linkedin.svg" alt="LinkedIn" height="55" /></a>&nbsp;
