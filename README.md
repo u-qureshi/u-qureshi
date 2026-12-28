@@ -1,14 +1,10 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Umar Qureshi, Full Stack Developer. One cinema seat is booked and travels through the interface, the API and the database." width="100%" />
-
-<br/><br/>
+<p><img src="./assets/banner.svg" alt="Umar Qureshi, Full Stack Developer. One cinema seat is booked and travels through the interface, the API and the database." width="100%" /></p>
 
 <a href="mailto:uqureshi461@gmail.com"><img src="./assets/link-email.svg" alt="Email" height="55" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/umarqureshi07/"><img src="./assets/link-linkedin.svg" alt="LinkedIn" height="55" /></a>&nbsp;
 <a href="https://github.com/u-qureshi"><img src="./assets/link-github.svg" alt="GitHub" height="55" /></a>
-
-<br/><br/>
 
 **FULL STACK DEVELOPER** &nbsp;·&nbsp; **WEB APPLICATIONS** &nbsp;·&nbsp; **API DEVELOPMENT** &nbsp;·&nbsp; **AUTOMATION**
 
