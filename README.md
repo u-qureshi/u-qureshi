@@ -148,11 +148,10 @@ I develop end-to-end web experiences, from accessible interfaces and application
 
 <div align="center">
 
-<a href="https://github.com/u-qureshi/CinemaManagmentSystem"><img src="https://github-readme-stats.vercel.app/api/pin/?username=u-qureshi&repo=CinemaManagmentSystem&theme=github_dark&hide_border=true" alt="Cinema Management System repository" /></a>
-<a href="https://github.com/u-qureshi/ai-schedule-university"><img src="https://github-readme-stats.vercel.app/api/pin/?username=u-qureshi&repo=ai-schedule-university&theme=github_dark&hide_border=true" alt="AI Schedule University repository" /></a>
-
-<a href="https://github.com/u-qureshi/newsletter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=u-qureshi&repo=newsletter&theme=github_dark&hide_border=true" alt="Newsletter repository" /></a>
-<a href="https://github.com/u-qureshi/portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=u-qureshi&repo=portfolio&theme=github_dark&hide_border=true" alt="Portfolio repository" /></a>
+<a href="https://github.com/u-qureshi/CinemaManagmentSystem"><img src="./assets/repo-cinema.svg" width="418" alt="Cinema Management System. Movies, showtimes and seat booking on the desktop. Java, Swing, MySQL." /></a>
+<a href="https://github.com/u-qureshi/ai-schedule-university"><img src="./assets/repo-scheduler.svg" width="418" alt="AI Schedule University. University timetables from a genetic algorithm. Next.js, React, Supabase." /></a>
+<a href="https://github.com/u-qureshi/newsletter"><img src="./assets/repo-newsletter.svg" width="418" alt="Newsletter. New YouTube episodes, emailed to you as notes. Python, FastAPI, Next.js." /></a>
+<a href="https://github.com/u-qureshi/portfolio"><img src="./assets/repo-portfolio.svg" width="418" alt="Portfolio. A personal site that animates as you scroll. HTML, CSS, JavaScript." /></a>
 
 </div>
 
@@ -164,16 +163,12 @@ I develop end-to-end web experiences, from accessible interfaces and application
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=u-qureshi&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Umar's GitHub statistics" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=u-qureshi&layout=compact&theme=github_dark&hide_border=true" alt="Most-used languages across public repositories" height="165" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=u-qureshi&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+<img src="./assets/languages.svg" width="418" align="middle" alt="Languages by project, as a share of source code. Cinema Management System: Java 100%. AI Schedule University: JavaScript 99%. Newsletter: Python 68%, TypeScript 32%. Portfolio: CSS 47%, JavaScript 32%, HTML 20%." />&nbsp;
+<img src="https://streak-stats.demolab.com?user=u-qureshi&hide_border=true&background=45,1D21CC,3F4CFF&stroke=8790FF&ring=FF5A1F&fire=FFFFFF&currStreakNum=FFFFFF&currStreakLabel=FFFFFF&sideNums=FFFFFF&sideLabels=E1E4FF&dates=CDD2FF&border_radius=18&card_width=410&card_height=298" width="410" align="middle" alt="GitHub contribution streak" />
 
 </div>
 
-<sub>Stats are provided by independent services and may occasionally be unavailable. Language cards represent repository data, not a complete skills assessment.</sub>
+<sub>Language shares are measured from the code in each repository. They describe these projects, not everything I work with. The streak card is live and comes from an independent service.</sub>
 
 ---
 
